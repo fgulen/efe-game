@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadık Efe'nin Odası</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <h1 class="logo">🍬 Sadık Efe'nin Odası 🍫</h1>
+            <p class="subtitle">Tatlı Anıların Evi</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Çikolata ve Şeker Bölümü -->
+        <section class="candy-section">
+            <h2>🍭 Çikolata & Şeker Koleksiyonu</h2>
+            <div class="candy-grid">
+                <div class="candy-card">
+                    <div class="candy-image" style="background: linear-gradient(135deg, #d4a574 0%, #8b4513 100%);">
+                        <span class="candy-emoji">🍫</span>
+                    </div>
+                    <h3>Sütlü Çikolata</h3>
+                    <p class="click-hint">Tıkla!</p>
+                </div>
+                <div class="candy-card">
+                    <div class="candy-image" style="background: linear-gradient(135deg, #ff6b9d 0%, #c23373 100%);">
+                        <span class="candy-emoji">🍬</span>
+                    </div>
+                    <h3>Renkli Şekerler</h3>
+                    <p class="click-hint">Tıkla!</p>
+                </div>
+                <div class="candy-card">
+                    <div class="candy-image" style="background: linear-gradient(135deg, #ffd700 0%, #ff8c00 100%);">
+                        <span class="candy-emoji">🍭</span>
+                    </div>
+                    <h3>Lolipoplar</h3>
+                    <p class="click-hint">Tıkla!</p>
+                </div>
+                <div class="candy-card">
+                    <div class="candy-image" style="background: linear-gradient(135deg, #ff1493 0%, #8b008b 100%);">
+                        <span class="candy-emoji">🍩</span>
+                    </div>
+                    <h3>Donutlar</h3>
+                    <p class="click-hint">Tıkla!</p>
+                </div>
+                <div class="candy-card">
+                    <div class="candy-image" style="background: linear-gradient(135deg, #98d8c8 0%, #6ab7a8 100%);">
+                        <span class="candy-emoji">🧁</span>
+                    </div>
+                    <h3>Cupcake'ler</h3>
+                    <p class="click-hint">Tıkla!</p>
+                </div>
+                <div class="candy-card">
+                    <div class="candy-image" style="background: linear-gradient(135deg, #ff6347 0%, #ff0000 100%);">
+                        <span class="candy-emoji">🍰</span>
+                    </div>
+                    <h3>Pastalar</h3>
+                    <p class="click-hint">Tıkla!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fotoğraf Yükleme Bölümü -->
+        <section class="upload-section">
+            <h2>📸 Sadık'ın Fotoğrafları</h2>
+            <div class="upload-container">
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="photoInput" accept="image/*" multiple style="display: none;">
+                    <div class="upload-content">
+                        <span class="upload-emoji">📷</span>
+                        <h3>Fotoğraf Ekle</h3>
+                        <p>Tıkla veya fotoğrafları sürükle</p>
+                        <button class="upload-btn" onclick="document.getElementById('photoInput').click()">
+                            <span class="upload-icon">➕</span>
+                            Fotoğraf Seç
+                        </button>
+                    </div>
+                </div>
+                <p class="upload-info">💡 Birden fazla fotoğraf ekleyebilirsiniz!</p>
+            </div>
+        </section>
+
+        <!-- Fotoğraf Galerisi -->
+        <section class="gallery-section">
+            <h2>🖼️ Fotoğraf Galerisi</h2>
+            <div class="photo-gallery" id="photoGallery">
+                <div class="empty-gallery">
+                    <span class="empty-icon">📸</span>
+                    <p>Henüz fotoğraf eklenmedi</p>
+                    <p class="empty-hint">Yukarıdaki butonu kullanarak fotoğraf ekleyin!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for Sadık Efe</p>
+        <p>© 2025 Sadık Efe'nin Odası</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
